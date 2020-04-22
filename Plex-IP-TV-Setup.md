@@ -1,4 +1,4 @@
-[Here's a few images to help you set it up.](https://imgur.com/a/C3gQFwp)
+[Here's a few images to make it easier to set it up.](https://imgur.com/a/C3gQFwp)
 
 1) Make sure to have XTeVe software running and setup. 
 
